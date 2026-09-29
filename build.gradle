@@ -27,7 +27,7 @@ base {
     archivesName = mod_id
 }
 tasks.named("jar") {
-    archiveFileName = "${mod_id}-${minecraft_version}-${mod_version}-neoforge.jar"
+    archiveFileName = "${mod_id}-${mod_version}-mc${minecraft_version}-Create-${create_version}-neoforge.jar"
 }
 
 
@@ -126,13 +126,13 @@ dependencies {
 
 
     // JEI API (nur für Kompilierung)
-    compileOnly "mezz.jei:jei-1.21.1-neoforge-api:19.22.1.316"
+    compileOnly "mezz.jei:jei-1.21.1-neoforge-api:19.32.0.358"
 
     // JEI Plugin-Annotations (optional, falls du @JeiPlugin nutzt)
-    compileOnly "mezz.jei:jei-1.21.1-common-api:19.22.1.316"
+    compileOnly "mezz.jei:jei-1.21.1-common-api:19.32.0.358"
 
     // Laufzeit nur im Dev (damit ./gradlew runClient JEI lädt)
-    runtimeOnly "mezz.jei:jei-1.21.1-neoforge:19.22.1.316"
+    runtimeOnly "mezz.jei:jei-1.21.1-neoforge:19.32.0.358"
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

@@ -22,7 +22,7 @@ This introduces ore doubling (and beyond) directly into the Create workflow, mak
 
 - Minecraft **1.21.1**
 - NeoForge **21.1.x**
-- Create **6.0.6+** (within configured version range)
+- Create **6.0.9+** (within configured version range)
 
 ### 🔧 Requires
 
